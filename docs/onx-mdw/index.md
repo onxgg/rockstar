@@ -9,7 +9,7 @@ This guide is for server owners who have purchased the [ONX MDW](https://store.o
 
 ## Feedback and Support
 
-Support is available in our [discord server](https://onx.gg/discord). You can also give suggestions for what should be added in future versions of the resource.
+Support is available in our [discord server](https://store.onx.gg/discord). You can also give suggestions for what should be added in future versions of the resource.
 
 ## Installation
 

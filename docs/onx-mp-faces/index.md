@@ -13,7 +13,7 @@ Once you've purchased and downloaded the package, it is a ready-to-run resource 
 
 To support the additional 52 faces, your clothing script will need to be modified to increase the maximum value the shape ID can take. This should be an easy change.
 
-Feel free to create a pull request to create additional examples, or [join our discord](https://onx.gg/discord) for support doing this.
+Feel free to create a pull request to create additional examples, or [join our discord](https://store.onx.gg/discord) for support doing this.
 
 ## Examples
 
