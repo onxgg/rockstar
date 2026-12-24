@@ -513,6 +513,30 @@ title: CVP Developer Details
 - ytd Texture count: 12
 - yft Resolution for embedded liveries: Max 2048x2048
 
+# 2006-2026 Bollokan Dryvan Trailer
+
+## File Sizes
+
+- onx\_dryvan\_hi.yft: 1.8MB
+- onx\_dryvan.yft: 2.0MB
+- onx\_dryvan.ytd: 2.1MB
+- vehicles\_onx\_dryvan\_interior.ytd: 0.2MB
+- 32 yft mod parts: < 0.5MB
+
+## Model Polycount
+
+- L0: 61,020
+- L1: 36,125
+- L2: 12,586
+- L3: 5,954
+- L4: 544
+
+## Textures:
+
+- ytd Resolution: Max 1024x1024
+- ytd Texture count: 28
+- yft Resolution for embedded liveries: Max 2048x2048
+
 # 2017-2024 Annis Elegy RH-7
 
 ## File Sizes
@@ -951,6 +975,51 @@ title: CVP Developer Details
 
 - ytd Resolution: Max 1024x1024
 - ytd Texture count: 7
+- yft Resolution for embedded liveries: Max 2048x2048
+
+# 2006-2023 JoBuilt Linerunner
+
+## File Sizes
+
+- onx\_linerunner\_hi.yft: 5.8MB
+- onx\_linerunner.yft: 6.1MB
+- onx\_linerunner.ytd: 3.9MB
+- 34 yft mod parts: < 0.5MB
+
+## Model Polycount
+
+- L0: 172,562
+- L1: 95,653
+- L2: 44,961
+- L3: 18,331
+- L4: 1,998
+
+## Textures:
+
+- ytd Resolution: Max 1024x1024
+- ytd Texture count: 48
+- yft Resolution for embedded liveries: Max 2048x2048
+
+# 2006-2023 JoBuilt Linerunner Daycab
+
+## File Sizes
+
+- onx\_linerunner2\_hi.yft: 5.5MB
+- onx\_linerunner2.yft: 5.7MB
+- onx\_linerunner.ytd: 3.9MB
+
+## Model Polycount
+
+- L0: 161,465
+- L1: 87,569
+- L2: 41,748
+- L3: 17,051
+- L4: 1,590
+
+## Textures:
+
+- ytd Resolution: Max 1024x1024
+- ytd Texture count: 48
 - yft Resolution for embedded liveries: Max 2048x2048
 
 
